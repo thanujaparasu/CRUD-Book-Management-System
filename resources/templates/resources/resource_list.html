@@ -1,0 +1,48 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Resource Management System</title>
+</head>
+<body>
+
+<h1>Library Resource Management System</h1>
+<h2>Available Library Resources</h2>
+
+<a href="{% url 'add_resource' %}">Add New Resource</a>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>ID</th>
+        <th>Resource Name</th>
+        <th>Author</th>
+        <th>Category</th>
+        <th>Rental Fee</th>
+        <th>Availability</th>
+        <th>Actions</th>
+    </tr>
+
+    {% for resource in resources %}
+    <tr>
+        <td>{{ resource.resource_id }}</td>
+        <td>{{ resource.resource_name }}</td>
+        <td>{{ resource.author_name }}</td>
+        <td>{{ resource.category }}</td>
+        <td>{{ resource.rental_fee }}</td>
+        <td>{{ resource.is_available }}</td>
+        <td>
+            <a href="{% url 'update_resource' resource.resource_id %}">Update</a>
+
+            <form method="POST" action="{% url 'delete_resource' resource.resource_id %}">
+                {% csrf_token %}
+                <button type="submit">Delete</button>
+            </form>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>
+/

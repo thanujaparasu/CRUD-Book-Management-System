@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Library Resource</title>
+</head>
+<body>
+    <h1>Add New Library Resource</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Resource Name:</label>
+        <input type="text" name="resource_name" required>
+        <br><br>
+
+        <label>Author Name:</label>
+        <input type="text" name="author_name" required>
+        <br><br>
+
+        <label>Category:</label>
+        <input type="text" name="category" required>
+        <br><br>
+
+        <label>Rental Fee:</label>
+        <input type="number" name="rental_fee" required>
+        <br><br>
+
+        <label>Availability:</label>
+        <select name="is_available">
+            <option value="True">Available</option>
+            <option value="False">Not Available</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Add Resource</button>
+    </form>
+
+    <br>
+    <a href="{% url 'resource_list' %}">Back to Resource List</a>
+</body>
+</html>
