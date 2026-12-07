@@ -1,18 +1,18 @@
-# Library Resource Management System
+# Book Management System
 
 ## Exercise: Django MVT – CRUD Operations
 
-**Title:** Library Resource Management System
+**Title:** Book Management System
 
-**Aim:** To develop a simple Library Resource Management System using Django MVT architecture and perform CRUD operations using Django ORM.
+**Aim:** To develop a simple Book Management System using Django MVT architecture and perform CRUD operations using Django ORM.
 
 ## Problem Statement
 
-Create a Django web application to manage library resources. The application allows users to add, view, update, and delete library resource records.
+Create a Django web application to manage library resources. The application allows users to add, view, update, and delete Book records.
 
 ## Model Details
 
-Create a `LibraryResource` model with the following fields:
+Create a `Book` model with the following fields:
 
 1. `resource_name` – CharField
 2. `author_name` – CharField
@@ -43,11 +43,11 @@ The model also contains an automatically generated primary key.
 - HTML
 - CSS
 
-# Library Resource Management System
+# Book Management System
 
 ## Exercise: Django MVT – CRUD Operations
 
-**Title:** Library Resource Management System
+**Title:** Book Management System
 
 **Aim:** To develop a simple Library Resource Management System using Django MVT architecture and perform CRUD operations using Django ORM.
 
